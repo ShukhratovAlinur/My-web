@@ -1,0 +1,88 @@
+/* ==========================================================================
+   NOCTUARY — Design tokens
+   Single source of truth for colour, type, space, motion, elevation.
+   Change a value here and it propagates across every page.
+   ========================================================================== */
+:root {
+  /* ---- Brand palette -------------------------------------------------- */
+  --ink:        #14100f;   /* primary brand colour — warm near-black       */
+  --soot:       #1d1816;   /* raised dark surface                          */
+  --char:       #2a2422;   /* dark hairline / dark card                    */
+  --bone:       #f3eee6;   /* paper — primary light surface                */
+  --linen:      #e7dfd3;   /* secondary light surface                      */
+  --stone:      #706960;   /* muted text on light — 4.7:1 on bone (AA)     */
+  --ash:        #a9a29a;   /* muted text on dark                           */
+  --ember:      #af4a26;   /* single accent — 4.8:1 both ways on bone (AA) */
+  --ember-deep: #8f3a1b;   /* accent pressed                               */
+  --brass:      #c9a46a;   /* warm hairline detail, used sparingly         */
+  --danger:     #a8342b;
+  --success:    #3f6b4a;
+
+  /* ---- Semantic surfaces ---------------------------------------------- */
+  --bg:            var(--bone);
+  --bg-raised:     #fbf9f5;
+  --fg:            var(--ink);
+  --fg-muted:      var(--stone);
+  --rule:          color-mix(in srgb, var(--ink) 14%, transparent);
+  --rule-strong:   color-mix(in srgb, var(--ink) 28%, transparent);
+  --accent-fg:     var(--ember);   /* accent used as TEXT — flips on dark */
+
+  /* ---- Type ------------------------------------------------------------ */
+  /* Production swap: see assets/css/base.css @font-face block.            */
+  --font-display: "Noctuary Display", "Iowan Old Style", "Hoefler Text", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --font-body:    "Noctuary Sans", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  --font-mono:    ui-monospace, SFMono-Regular, "SF Mono", "Roboto Mono", Menlo, Consolas, monospace;
+
+  --step--2: clamp(0.688rem, 0.67rem + 0.09vw, 0.75rem);
+  --step--1: clamp(0.8rem,  0.77rem + 0.14vw, 0.875rem);
+  --step-0:  clamp(0.95rem, 0.92rem + 0.16vw, 1.0625rem);
+  --step-1:  clamp(1.125rem, 1.06rem + 0.32vw, 1.3125rem);
+  --step-2:  clamp(1.35rem, 1.22rem + 0.62vw, 1.75rem);
+  --step-3:  clamp(1.7rem,  1.44rem + 1.2vw,  2.5rem);
+  --step-4:  clamp(2.1rem,  1.62rem + 2.2vw,  3.6rem);
+  --step-5:  clamp(2.6rem,  1.7rem + 4.1vw,   5.4rem);
+  --step-6:  clamp(3.1rem,  1.5rem + 7.2vw,   8.5rem);
+
+  --lh-tight: 0.98;
+  --lh-snug:  1.12;
+  --lh-body:  1.62;
+  --tr-display: -0.022em;
+  --tr-mono:    0.14em;
+  --measure:  64ch;
+
+  /* ---- Space (4pt base, fluid where it matters) ----------------------- */
+  --sp-1: 0.25rem; --sp-2: 0.5rem;  --sp-3: 0.75rem; --sp-4: 1rem;
+  --sp-5: 1.5rem;  --sp-6: 2rem;    --sp-7: 3rem;    --sp-8: 4rem;
+  --sp-9: 6rem;    --sp-10: 8rem;
+  --section:  clamp(4.5rem, 9vw, 10rem);
+  --gutter:   clamp(1.25rem, 4vw, 2.75rem);
+  --maxw:     84rem;   /* 1344px */
+  --maxw-wide:96rem;
+
+  /* ---- Radius / elevation --------------------------------------------- */
+  --r-xs: 2px; --r-sm: 3px; --r-md: 6px; --r-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(20,16,15,.06), 0 2px 8px rgba(20,16,15,.04);
+  --shadow-md: 0 6px 18px rgba(20,16,15,.08), 0 18px 44px rgba(20,16,15,.07);
+  --shadow-lg: 0 24px 70px rgba(20,16,15,.18);
+
+  /* ---- Motion --------------------------------------------------------- */
+  --ease:      cubic-bezier(.22,.61,.36,1);
+  --ease-out:  cubic-bezier(.16,1,.3,1);
+  --ease-in-out: cubic-bezier(.65,0,.35,1);
+  --t-fast: 160ms; --t-mid: 320ms; --t-slow: 620ms; --t-cine: 1100ms;
+
+  --z-nav: 60; --z-drawer: 80; --z-modal: 90; --z-toast: 100;
+  --header-h: 4.5rem;
+}
+
+/* Dark section context — opt in with [data-theme="dark"] on any container. */
+[data-theme="dark"] {
+  --bg: var(--ink);
+  --bg-raised: var(--soot);
+  --fg: var(--bone);
+  --fg-muted: var(--ash);
+  --rule: color-mix(in srgb, var(--bone) 16%, transparent);
+  --rule-strong: color-mix(in srgb, var(--bone) 32%, transparent);
+  --accent-fg: #cf7345;            /* lightened accent — 5.6:1 on ink (AA) */
+  color-scheme: dark;
+}

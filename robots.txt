@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /order.html
+Disallow: /styleguide.html
+
+Sitemap: https://noctuary.example/sitemap.txt

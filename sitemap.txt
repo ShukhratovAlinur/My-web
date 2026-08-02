@@ -1,0 +1,9 @@
+https://noctuary.example/
+https://noctuary.example/collection.html
+https://noctuary.example/product-alcova.html
+https://noctuary.example/product-verdigris.html
+https://noctuary.example/product-oud-cendre.html
+https://noctuary.example/product-discovery.html
+https://noctuary.example/atelier.html
+https://noctuary.example/faq.html
+https://noctuary.example/contact.html

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system | Noctuary</title>
+<meta name="description" content="Internal reference: colour, type scale, components and interaction states used across the Noctuary site.">
+<link rel="canonical" href="https://noctuary.example/styleguide.html">
+<meta name="theme-color" content="#14100f">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NOCTUARY">
+<meta property="og:title" content="Design system | Noctuary">
+<meta property="og:description" content="Internal reference: colour, type scale, components and interaction states used across the Noctuary site.">
+<meta property="og:url" content="https://noctuary.example/styleguide.html">
+<meta property="og:image" content="https://noctuary.example/assets/img/og-noctuary.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The NOCTUARY wordmark on a warm amber field of light">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<noscript><style>
+  /* Without JavaScript the mobile menu cannot be toggled, so render it inline
+     and drop the toggle. Everything else degrades on its own. */
+  .menu { position: static; clip-path: none; pointer-events: auto; padding-block: var(--sp-6); }
+  .menu__link { opacity: 1; transform: none; }
+  .burger, .card-product__quick, .rail-nav, .buybar { display: none; }
+  .card-product__vessel { opacity: 1; }
+</style></noscript>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header" data-header data-theme="dark">
+  <div class="shell shell--wide header__bar">
+    <a class="wordmark" href="index.html" aria-label="NOCTUARY — home">Noctuary<sup>°</sup></a>
+    <nav class="nav" aria-label="Primary"><a class="nav__link" href="collection.html">Collection</a><a class="nav__link" href="atelier.html">Atelier</a><a class="nav__link" href="faq.html">Care & FAQ</a><a class="nav__link" href="contact.html">Contact</a></nav>
+    <div class="header__actions">
+      <a class="btn btn--ghost btn--sm hide-sm" href="product-discovery.html"><span class="btn__label">Order</span></a>
+      <button class="icon-btn" type="button" data-drawer-open aria-label="Open your order">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9.5 8V6.5a2.5 2.5 0 0 1 5 0V8"/></svg>
+        <span class="cart-count" data-cart-count data-empty="true">0</span>
+      </button>
+      <button class="icon-btn burger" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile" aria-hidden="true" data-theme="dark">
+  <ul class="menu__list"><li class="menu__item"><a class="menu__link" href="collection.html" style="--i:0">
+          <span class="num">01</span><span>Collection</span></a></li><li class="menu__item"><a class="menu__link" href="atelier.html" style="--i:1">
+          <span class="num">02</span><span>Atelier</span></a></li><li class="menu__item"><a class="menu__link" href="faq.html" style="--i:2">
+          <span class="num">03</span><span>Care & FAQ</span></a></li><li class="menu__item"><a class="menu__link" href="contact.html" style="--i:3">
+          <span class="num">04</span><span>Contact</span></a></li></ul>
+  <div class="stack" style="--gap:var(--sp-4)">
+    <a class="btn btn--light" href="product-discovery.html"><span class="btn__label">Order the discovery set</span></a>
+    <p class="small muted">atelier@noctuary.example · +351 200 000 000</p>
+  </div>
+</nav><main id="main"><section class="page-head grain" data-theme="dark">
+  <div class="shell shell--wide page-head__inner">
+    <h1>Design system</h1>
+    <p class="lede">Every token and component used across the site, with the interaction states. This page is excluded from search indexes and can be deleted at launch or kept as internal documentation.</p>
+  </div>
+</section>
+<div class="shell">
+  <section class="section section--tight"><h2>Colour</h2><div class="swatches" style="padding-top:var(--sp-5)"><div class="swatch"><i style="background:#14100f"></i><strong class="small">Ink</strong><code>#14100f</code></div><div class="swatch"><i style="background:#1d1816"></i><strong class="small">Soot</strong><code>#1d1816</code></div><div class="swatch"><i style="background:#f3eee6"></i><strong class="small">Bone</strong><code>#f3eee6</code></div><div class="swatch"><i style="background:#e7dfd3"></i><strong class="small">Linen</strong><code>#e7dfd3</code></div><div class="swatch"><i style="background:#706960"></i><strong class="small">Stone (muted)</strong><code>#706960</code></div><div class="swatch"><i style="background:#af4a26"></i><strong class="small">Ember (accent)</strong><code>#af4a26</code></div><div class="swatch"><i style="background:#cf7345"></i><strong class="small">Accent on dark</strong><code>#cf7345</code></div><div class="swatch"><i style="background:#c9a46a"></i><strong class="small">Brass</strong><code>#c9a46a</code></div><div class="swatch"><i style="background:#a8342b"></i><strong class="small">Danger</strong><code>#a8342b</code></div></div>
+    <p class="small muted" style="padding-top:var(--sp-4)">Ink is the brand colour and ember the single accent; brass appears only as a hairline or an italic display accent. Measured against the bone surface: body text 16.4:1, muted text 4.7:1, ember 4.8:1, and bone on an ember button 4.8:1 — all above the 4.5:1 AA threshold for normal text. On ink, accent text switches to the lightened accent at 5.6:1 automatically via the dark theme token.</p></section>
+  <section class="section section--tight"><h2>Typography</h2><div style="padding-top:var(--sp-5)"><div class="type-row"><span class="display" style="font-size:var(--step-6)">Display XL</span><small>step-6 · hero headline</small></div><div class="type-row"><span class="display" style="font-size:var(--step-5)">Display L</span><small>step-5 · page titles</small></div><div class="type-row"><span class="display" style="font-size:var(--step-4)">Display M</span><small>step-4 · section headings</small></div><div class="type-row"><span class="display" style="font-size:var(--step-2)">Display S</span><small>step-2 · card titles</small></div><div class="type-row"><span class="lede" style="font-size:var(--step-1)">Lede paragraph</span><small>step-1 · intros</small></div><div class="type-row"><span class="" style="font-size:var(--step-0)">Body copy at reading size</span><small>step-0 · default</small></div><div class="type-row"><span class="small muted" style="font-size:var(--step--1)">Small supporting text</span><small>step--1 · captions, help</small></div><div class="type-row"><span class="eyebrow eyebrow--plain" style="font-size:var(--step--2)">MONO EYEBROW LABEL</span><small>step--2 · labels, specs</small></div></div></section>
+  <section class="section section--tight"><h2>Buttons</h2>
+    <div class="demo" style="margin-top:var(--sp-5)">
+      <p class="demo__label">Variants</p>
+      <div class="row"><button class="btn" type="button"><span class="btn__label">Primary</span></button>
+        <button class="btn btn--accent" type="button"><span class="btn__label">Accent</span></button>
+        <button class="btn btn--ghost" type="button"><span class="btn__label">Ghost</span></button>
+        <button class="btn btn--sm" type="button"><span class="btn__label">Small</span></button></div>
+      <p class="demo__label">States</p>
+      <div class="row"><button class="btn is-loading" type="button"><span class="btn__label">Loading</span></button>
+        <button class="btn" type="button" disabled><span class="btn__label">Disabled</span></button>
+        <button class="btn magnetic" type="button" data-magnetic="0.3"><span class="btn__label">Magnetic</span></button></div>
+      <p class="demo__label">Links</p>
+      <div class="row"><a class="link" href="styleguide.html">Underline on hover</a>
+        <a class="link link--on" href="styleguide.html">Underline by default</a>
+        <a class="link-arrow" href="styleguide.html">With arrow
+          <svg width="18" height="8" viewBox="0 0 18 8" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 4h16M12.5.5 16.5 4l-4 3.5"/></svg></a></div>
+    </div></section>
+  <section class="section section--tight"><h2>Badges, chips, meters</h2>
+    <div class="demo" style="margin-top:var(--sp-5)">
+      <div class="row"><span class="badge">Neutral</span><span class="badge badge--accent badge--dot">In production</span>
+        <span class="badge badge--solid">Solid</span>
+        <button class="chip" type="button" aria-pressed="true">Selected chip</button>
+        <button class="chip" type="button" aria-pressed="false">Chip</button></div>
+      <div class="meter is-in"><div class="meter__track"><span class="meter__fill" style="--val:72%"></span></div>
+        <div class="meter__row"><span>Longevity</span><span>7–9 hours</span></div></div>
+    </div></section>
+  <section class="section section--tight"><h2>Form fields</h2>
+    <form class="demo" style="margin-top:var(--sp-5)" data-form="demo" novalidate>
+      <p class="demo__label">Default, help text, error and disabled</p>
+      <div class="form-grid form-grid--2">
+        <div class="field"><label class="field__label" for="sg1">Text input <span class="req">*</span></label>
+          <input class="input" id="sg1" name="a" required><p class="field__help">Help text sits under the field.</p><p class="field__error" role="alert"></p></div>
+        <div class="field has-error"><label class="field__label" for="sg2">Error state</label>
+          <input class="input" id="sg2" value="not-an-email" aria-invalid="true"><p class="field__error">Enter a valid email address.</p></div>
+        <div class="field"><label class="field__label" for="sg3">Select</label>
+          <select class="select" id="sg3"><option>Option one</option><option>Option two</option></select></div>
+        <div class="field"><label class="field__label" for="sg4">Disabled</label><input class="input" id="sg4" value="Read only" disabled></div>
+        <div class="field form-grid__wide"><label class="field__label" for="sg5">Textarea</label><textarea class="textarea" id="sg5"></textarea></div>
+      </div>
+      <label class="check"><input type="checkbox"><span>Checkbox with a longer label that wraps onto a second line to show alignment.</span></label>
+      <div class="row"><button class="btn" type="submit"><span class="btn__label">Validate</span></button>
+        <span class="small muted">Submitting runs the real validation and toast logic.</span></div>
+    </form></section>
+  <section class="section section--tight"><h2>Feedback and empty states</h2>
+    <div class="cols-2 grid" style="padding-top:var(--sp-5)">
+      <div class="state"><p class="eyebrow eyebrow--plain">Empty</p><h3>Nothing here yet</h3>
+        <p>Used for an empty order, a filter with no matches, or an unpopulated list.</p>
+        <a class="btn btn--ghost btn--sm" href="collection.html"><span class="btn__label">Primary action</span></a></div>
+      <div class="state state--error"><p class="eyebrow eyebrow--plain" style="color:var(--danger)">Error</p><h3>Something failed</h3>
+        <p>Used when a request does not complete. Always paired with a retry.</p>
+        <button class="btn btn--ghost btn--sm" type="button" data-modal-open="sg-modal"><span class="btn__label">Open modal</span></button></div>
+      <div class="card"><p class="demo__label">Loading skeleton</p>
+        <div class="skeleton skeleton--media" style="margin-bottom:var(--sp-4)"></div>
+        <div class="skeleton" style="margin-bottom:.5rem"></div><div class="skeleton skeleton--line-sm"></div></div>
+      <div class="card"><p class="demo__label">Toasts</p>
+        <div class="stack" style="--gap:var(--sp-3)">
+          <div class="toast is-in" style="position:static"><div><span class="toast__title">Added to order</span><span>Alcova N° 07 — 50 ml</span></div></div>
+          <div class="toast toast--error is-in" style="position:static"><div><span class="toast__title">Check the form</span><span>Some details are missing.</span></div></div>
+        </div></div>
+    </div></section>
+  <section class="section section--tight"><h2>Accordion</h2>
+    <div class="acc" data-acc data-acc-single style="margin-top:var(--sp-5)">
+      <div class="acc__item is-open"><h3><button class="acc__btn" type="button">An open item<span class="acc__icon" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="sg-a1"><div><p>Panels animate on grid-template-rows and stay readable with JavaScript disabled.</p></div></div></div>
+      <div class="acc__item"><h3><button class="acc__btn" type="button">A closed item<span class="acc__icon" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="sg-a2"><div><p>Only one item opens at a time when data-acc-single is set.</p></div></div></div>
+    </div></section>
+</div>
+<div class="modal" id="sg-modal" role="dialog" aria-modal="true" aria-labelledby="sgm" aria-hidden="true">
+  <button class="icon-btn modal__close" type="button" data-modal-close aria-label="Close">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <p class="eyebrow eyebrow--plain">Dialog</p>
+  <h2 class="display--sm" id="sgm">Modal component</h2>
+  <p class="small muted">Focus is trapped while open, Escape closes it, and focus returns to the trigger.</p>
+  <button class="btn btn--wide" type="button" data-modal-close><span class="btn__label">Close</span></button>
+</div></main><footer class="footer grain" data-theme="dark">
+  <div class="shell shell--wide">
+    <div class="footer__grid">
+      <div class="stack" style="--gap:var(--sp-4)">
+        <p class="wordmark">Noctuary<sup>°</sup></p>
+        <p class="small" style="color:var(--ash);max-width:30ch">Extrait de parfum, poured in six-litre batches in Lisbon. Three scents in production.</p>
+        <address class="small" style="color:var(--ash)">
+          Travessa do Sal 12<br>1200-000 Lisboa, Portugal<br>
+          <a class="link" href="mailto:atelier@noctuary.example">atelier@noctuary.example</a>
+        </address>
+      </div>
+      <div><h2 class="footer__h">Collection</h2><ul><li><a class="link" href="product-alcova.html">Alcova N° 07</a></li><li><a class="link" href="product-verdigris.html">Verdigris N° 02</a></li><li><a class="link" href="product-oud-cendre.html">Oud Cendré N° 11</a></li><li><a class="link" href="product-discovery.html">Discovery set</a></li></ul></div><div><h2 class="footer__h">House</h2><ul><li><a class="link" href="atelier.html">The atelier</a></li><li><a class="link" href="faq.html">Care & FAQ</a></li><li><a class="link" href="contact.html">Contact</a></li><li><a class="link" href="styleguide.html">Design system</a></li></ul></div>
+      <div class="stack" style="--gap:var(--sp-4)">
+        <h2 class="footer__h">Batch notices</h2>
+        <p class="small" style="color:var(--ash)">Four or five emails a year: new batches, restocks, studio openings.</p>
+        <form class="subscribe" data-form="newsletter" novalidate>
+          <div class="field">
+            <label class="sr-only" for="nl-email">Email address</label>
+            <input class="input" id="nl-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <button class="btn btn--light btn--sm" type="submit"><span class="btn__label">Join</span></button>
+        </form>
+      </div>
+    </div>
+    <p class="footer__mark" aria-hidden="true">Noctuary</p>
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> Noctuary Lda. All rights reserved.</p>
+      <p>Company registration and VAT number to be added before launch.</p>
+      <ul class="row" style="gap:var(--sp-5)">
+        <li><a class="link" href="faq.html#shipping">Shipping</a></li>
+        <li><a class="link" href="faq.html#returns">Returns</a></li>
+        <li><a class="link" href="contact.html">Press</a></li>
+      </ul>
+    </div>
+  </div>
+</footer><aside class="drawer" role="dialog" aria-modal="true" aria-label="Your order" aria-hidden="true">
+  <div class="drawer__head">
+    <p class="eyebrow eyebrow--plain">Your order</p>
+    <button class="icon-btn" type="button" data-drawer-close aria-label="Close your order">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+    </button>
+  </div>
+  <div class="drawer__body" data-cart-lines></div>
+  <div class="drawer__foot" data-cart-empty-toggle hidden>
+    <div class="totals">
+      <div class="totals__row"><span>Subtotal</span><span class="num" data-sub>—</span></div>
+      <div class="totals__row"><span>Shipping <span class="muted">(tracked, EU)</span></span><span class="num" data-ship>—</span></div>
+      <div class="totals__row totals__row--grand"><span>Total</span><span class="num" data-grand>—</span></div>
+    </div>
+    <p class="small muted" data-free-ship-note></p>
+    <a class="btn btn--wide" href="order.html"><span class="btn__label">Continue to order details</span></a>
+    <p class="small muted">Duties for non-EU destinations are settled on delivery.</p>
+  </div>
+</aside><script src="assets/js/data.js"></script>
+<script src="assets/js/app.js" defer></script>
+
+</body>
+</html>
